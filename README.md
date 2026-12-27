@@ -60,42 +60,121 @@ Software Engineer based in Al-Mahalla Al-Kubra, Egypt, currently working with **
 
 <br />
 
-| Area | Technologies <img src="./assets/pixel.png" width="1200" height="0" alt="" /> |
-| --- | --- |
-| **Languages** | HTML, CSS, Sass, JavaScript, TypeScript |
-| **Front-End** | React.js, Next.js, Redux, Recoil, React Query, Zustand, jQuery |
-| **UI & Styling** | TailwindCSS, Bootstrap, Pug.js, Figma |
-| **Back-End** | Node.js, Express.js, MongoDB, Laravel |
-| **Tooling** | Vite, Webpack, Jest, Git, GitHub |
+<table>
+<thead>
+<tr>
+<th nowrap="nowrap">Area</th>
+<th nowrap="nowrap">Technologies <img src="./assets/pixel.png" width="1200" height="0" alt="" /></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td nowrap="nowrap"><strong>Languages</strong></td>
+<td nowrap="nowrap">HTML, CSS, Sass, JavaScript, TypeScript</td>
+</tr>
+<tr>
+<td nowrap="nowrap"><strong>Front-End</strong></td>
+<td nowrap="nowrap">React.js, Next.js, Redux, Recoil, React Query, Zustand, jQuery</td>
+</tr>
+<tr>
+<td nowrap="nowrap"><strong>UI &amp; Styling</strong></td>
+<td nowrap="nowrap">TailwindCSS, Bootstrap, Pug.js, Figma</td>
+</tr>
+<tr>
+<td nowrap="nowrap"><strong>Back-End</strong></td>
+<td nowrap="nowrap">Node.js, Express.js, MongoDB, Laravel</td>
+</tr>
+<tr>
+<td nowrap="nowrap"><strong>Tooling</strong></td>
+<td nowrap="nowrap">Vite, Webpack, Jest, Git, GitHub</td>
+</tr>
+</tbody>
+</table>
 
 ---
 
 ## Experience
 
-| Period | Role | Company <img src="./assets/pixel.png" width="1200" height="0" alt="" /> |
-| --- | --- | --- |
-| **Feb 2025 – Present** | Frontend Developer | Future Information Systems (FIS) |
-| **Jul 2024 – Feb 2025** | Frontend Developer | 5D ITS |
-| **Jul 2022 – Dec 2023** | Frontend Developer | Spider-Te8 |
-| **2019 – 2022** | Frontend Developer | Freelancing Platforms |
+<table>
+<thead>
+<tr>
+<th nowrap="nowrap">Period</th>
+<th nowrap="nowrap">Role</th>
+<th nowrap="nowrap">Company <img src="./assets/pixel.png" width="1200" height="0" alt="" /></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td nowrap="nowrap"><strong>Feb 2025 – Present</strong></td>
+<td nowrap="nowrap">Frontend Developer</td>
+<td nowrap="nowrap">Future Information Systems (FIS)</td>
+</tr>
+<tr>
+<td nowrap="nowrap"><strong>Jul 2024 – Feb 2025</strong></td>
+<td nowrap="nowrap">Frontend Developer</td>
+<td nowrap="nowrap">5D ITS</td>
+</tr>
+<tr>
+<td nowrap="nowrap"><strong>Jul 2022 – Dec 2023</strong></td>
+<td nowrap="nowrap">Frontend Developer</td>
+<td nowrap="nowrap">Spider-Te8</td>
+</tr>
+<tr>
+<td nowrap="nowrap"><strong>2019 – 2022</strong></td>
+<td nowrap="nowrap">Frontend Developer</td>
+<td nowrap="nowrap">Freelancing Platforms</td>
+</tr>
+</tbody>
+</table>
 
 ---
 
 ## Featured Work
 
-| Project | Description <img src="./assets/pixel.png" width="1200" height="0" alt="" /> | Links |
-| --- | --- | --- |
-| **[Portfolio](https://jrazap.com/)** | Personal site with selected work, experience, and contact. | [Live](https://jrazap.com/) |
-| **[Contact Card](https://card.jrazap.com/)** | Link-in-bio and NFC tap card with a dark/light glass UI. | [Live](https://card.jrazap.com/) |
+<table>
+<thead>
+<tr>
+<th nowrap="nowrap">Project</th>
+<th nowrap="nowrap">Description <img src="./assets/pixel.png" width="1200" height="0" alt="" /></th>
+<th nowrap="nowrap">Links</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td nowrap="nowrap"><strong><a href="https://jrazap.com/">Portfolio</a></strong></td>
+<td nowrap="nowrap">Personal site with selected work, experience, and contact.</td>
+<td nowrap="nowrap"><a href="https://jrazap.com/">Live</a></td>
+</tr>
+<tr>
+<td nowrap="nowrap"><strong><a href="https://card.jrazap.com/">Contact Card</a></strong></td>
+<td nowrap="nowrap">Link-in-bio and NFC tap card with a dark/light glass UI.</td>
+<td nowrap="nowrap"><a href="https://card.jrazap.com/">Live</a></td>
+</tr>
+</tbody>
+</table>
 
 ---
 
 ## Education
 
-| Year | Program <img src="./assets/pixel.png" width="1200" height="0" alt="" /> |
-| --- | --- |
-| **2018 – 2022** | B.Sc. Computer Science, Mansoura University |
-| **2020** | Front-End Web Developer Nanodegree, Udacity |
+<table>
+<thead>
+<tr>
+<th nowrap="nowrap">Year</th>
+<th nowrap="nowrap">Program <img src="./assets/pixel.png" width="1200" height="0" alt="" /></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td nowrap="nowrap"><strong>2018 – 2022</strong></td>
+<td nowrap="nowrap">B.Sc. Computer Science, Mansoura University</td>
+</tr>
+<tr>
+<td nowrap="nowrap"><strong>2020</strong></td>
+<td nowrap="nowrap">Front-End Web Developer Nanodegree, Udacity</td>
+</tr>
+</tbody>
+</table>
 
 ---
 
