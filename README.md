@@ -60,7 +60,7 @@ Software Engineer based in Al-Mahalla Al-Kubra, Egypt, currently working with **
 
 <br />
 
-| Area | Technologies |
+| Area | Technologies <img src="./assets/pixel.png" width="1200" height="0" alt="" /> |
 | --- | --- |
 | **Languages** | HTML, CSS, Sass, JavaScript, TypeScript |
 | **Front-End** | React.js, Next.js, Redux, Recoil, React Query, Zustand, jQuery |
@@ -72,7 +72,7 @@ Software Engineer based in Al-Mahalla Al-Kubra, Egypt, currently working with **
 
 ## Experience
 
-| Period | Role | Company |
+| Period | Role | Company <img src="./assets/pixel.png" width="1200" height="0" alt="" /> |
 | --- | --- | --- |
 | **Feb 2025 – Present** | Frontend Developer | Future Information Systems (FIS) |
 | **Jul 2024 – Feb 2025** | Frontend Developer | 5D ITS |
@@ -83,7 +83,7 @@ Software Engineer based in Al-Mahalla Al-Kubra, Egypt, currently working with **
 
 ## Featured Work
 
-| Project | Description | Links |
+| Project | Description <img src="./assets/pixel.png" width="1200" height="0" alt="" /> | Links |
 | --- | --- | --- |
 | **[Portfolio](https://jrazap.com/)** | Personal site with selected work, experience, and contact. | [Live](https://jrazap.com/) |
 | **[Contact Card](https://card.jrazap.com/)** | Link-in-bio and NFC tap card with a dark/light glass UI. | [Live](https://card.jrazap.com/) |
@@ -92,7 +92,7 @@ Software Engineer based in Al-Mahalla Al-Kubra, Egypt, currently working with **
 
 ## Education
 
-| Year | Program |
+| Year | Program <img src="./assets/pixel.png" width="1200" height="0" alt="" /> |
 | --- | --- |
 | **2018 – 2022** | B.Sc. Computer Science, Mansoura University |
 | **2020** | Front-End Web Developer Nanodegree, Udacity |
